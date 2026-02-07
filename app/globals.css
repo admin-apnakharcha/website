@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ink: #0d0f12;
+    --mid: #3a3f46;
+    --soft: #8a9099;
+    --brand-1: #1e62ff;
+    --brand-2: #12b981;
+    --brand-3: #ffb020;
+    --paper: #f7f5f2;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color: var(--ink);
+    background: var(--paper);
+  }
+
+  body {
+    font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+    background: var(--paper);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Fraunces", ui-serif, Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+@layer utilities {
+  .text-ink {
+    color: var(--ink);
+  }
+  .text-mid {
+    color: var(--mid);
+  }
+  .text-soft {
+    color: var(--soft);
+  }
+}
