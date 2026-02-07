@@ -47,25 +47,25 @@ const Screens = () => {
   ];
 
   return (
-    <section className="py-24 px-6 bg-transparent relative overflow-hidden">
+    <section className="py-16 sm:py-24 px-4 sm:px-6 bg-transparent relative overflow-hidden">
       <div className="absolute top-1/3 right-0 w-96 h-96 bg-blue-200/60 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse" />
       <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-emerald-200/60 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse" />
 
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="text-left mb-16">
+        <div className="text-left mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full mb-6 border border-black/10">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-mid">MVP MODULES</span>
           </div>
-          <h2 className="text-5xl md:text-6xl font-bold text-ink mb-6 leading-tight">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-ink mb-6 leading-tight">
             Clean, Practical,
             <span className="text-mid"> Student-First</span>
           </h2>
-          <p className="text-xl text-mid max-w-3xl leading-relaxed">
+          <p className="text-lg sm:text-xl text-mid max-w-3xl leading-relaxed">
             Focused on the workflows students actually need from day one.
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8 mb-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 lg:gap-8 mb-14 sm:mb-20">
           {modules.map((module, idx) => (
             <ModuleCard key={idx} {...module} />
           ))}
@@ -74,7 +74,7 @@ const Screens = () => {
         <div id="mvp-roadmap" className="relative scroll-mt-28">
           <div className="absolute inset-0 bg-gradient-to-r from-black/10 to-transparent rounded-3xl blur-2xl" />
 
-          <div className="relative bg-white rounded-3xl p-12 border border-black/10 shadow-2xl">
+          <div className="relative bg-white rounded-3xl p-6 sm:p-12 border border-black/10 shadow-2xl">
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div>
                 <p className="text-xs uppercase tracking-[0.25em] text-soft mb-3">ROADMAP</p>

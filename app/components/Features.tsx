@@ -1,12 +1,12 @@
 import { Home, ListTodo, Users, TrendingUp, Zap } from 'lucide-react';
 
 const FeatureCard = ({ icon: Icon, title, items }: { icon: any; title: string; items: string[] }) => (
-  <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-black/10 group">
+  <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-black/10 group">
     <div className="flex items-center gap-4 mb-6">
       <div className="w-12 h-12 bg-black rounded-2xl flex items-center justify-center">
         <Icon className="w-6 h-6 text-white" />
       </div>
-      <h3 className="text-2xl font-bold text-ink">{title}</h3>
+      <h3 className="text-xl sm:text-2xl font-bold text-ink">{title}</h3>
     </div>
     <ul className="space-y-3">
       {items.map((item, idx) => (
@@ -68,18 +68,18 @@ const Features = () => {
   ];
 
   return (
-    <section className="py-24 px-6 bg-transparent">
+    <section className="py-16 sm:py-24 px-4 sm:px-6 bg-transparent">
       <div className="max-w-7xl mx-auto">
-        <div className="text-left md:flex md:items-end md:justify-between mb-16 gap-8">
+        <div className="text-left md:flex md:items-end md:justify-between mb-10 sm:mb-16 gap-6 sm:gap-8">
           <div>
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full mb-6 border border-black/10">
               <Zap className="w-4 h-4 text-black" />
               <span className="text-xs font-semibold uppercase tracking-[0.2em] text-mid">MVP CORE MODULES</span>
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-ink mb-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-ink mb-4">
               Everything Needed for Shared Student Living
             </h2>
-            <p className="text-xl text-mid max-w-2xl">
+            <p className="text-lg sm:text-xl text-mid max-w-2xl">
               Built around real student workflows: rooms, bills, tasks, and fairness.
             </p>
           </div>
@@ -90,7 +90,7 @@ const Features = () => {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
           {features.map((feature, idx) => (
             <FeatureCard key={idx} {...feature} />
           ))}

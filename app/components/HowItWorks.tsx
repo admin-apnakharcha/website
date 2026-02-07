@@ -46,18 +46,18 @@ const HowItWorks = () => {
   ];
 
   return (
-    <section className="py-24 px-6 bg-transparent">
+    <section className="py-16 sm:py-24 px-4 sm:px-6 bg-transparent">
       <div className="max-w-7xl mx-auto">
-        <div className="text-left mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-ink mb-4">
+        <div className="text-left mb-10 sm:mb-16">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-ink mb-4">
             How the MVP Works
           </h2>
-          <p className="text-xl text-mid max-w-2xl">
+          <p className="text-lg sm:text-xl text-mid max-w-2xl">
             Simple, fast setup for shared student life
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-8">
           {steps.map((step, idx) => (
             <Step
               key={idx}

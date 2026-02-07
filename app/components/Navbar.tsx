@@ -3,15 +3,10 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const pathname = usePathname();
-
-  const isHomePage = pathname === "/";
-
   const navLinks = [
     { name: "Students", href: "/student-network" },
     { name: "Vendors", href: "/vendors" },
@@ -48,12 +43,12 @@ const Navbar = () => {
                 </Link>
               ))}
 
-              <Link
-                href={isHomePage ? "#waitlist" : "/#waitlist"}
+              <a
+                href="mailto:hello@apnakharcha.com"
                 className="px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-black hover:bg-gray-900 transition-colors"
               >
                 Join MVP Waitlist
-              </Link>
+              </a>
             </div>
 
             <button
@@ -84,13 +79,13 @@ const Navbar = () => {
                 {link.name}
               </Link>
             ))}
-            <Link
-              href={isHomePage ? "#waitlist" : "/#waitlist"}
+            <a
+              href="mailto:hello@apnakharcha.com"
               onClick={() => setIsOpen(false)}
               className="w-full mt-4 px-6 py-3 bg-black text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300 text-center block"
             >
               Join MVP Waitlist
-            </Link>
+            </a>
           </div>
         </div>
       )}

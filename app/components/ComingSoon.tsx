@@ -53,17 +53,17 @@ const ComingSoon = () => {
   ];
 
   return (
-    <section id="upcoming" className="py-24 px-6 bg-transparent scroll-mt-28">
+    <section id="upcoming" className="py-16 sm:py-24 px-4 sm:px-6 bg-transparent scroll-mt-28">
       <div className="max-w-7xl mx-auto">
-        <div className="text-left mb-16">
+        <div className="text-left mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full shadow-sm mb-6 border border-black/10">
             <Sparkles className="w-4 h-4 text-black" />
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-mid">UPCOMING</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-ink mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-ink mb-4">
             Future Additions After MVP
           </h2>
-          <p className="text-xl text-mid max-w-2xl">
+          <p className="text-lg sm:text-xl text-mid max-w-2xl">
             We are building the student ecosystem step by step.
           </p>
         </div>

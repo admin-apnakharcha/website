@@ -55,12 +55,12 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-black text-white py-16 px-6 relative overflow-hidden">
+    <footer className="bg-black text-white py-12 sm:py-16 px-4 sm:px-6 relative overflow-hidden">
       <div className="absolute -top-32 right-0 h-64 w-64 rounded-full bg-emerald-500/30 blur-3xl" />
       <div className="absolute bottom-0 left-0 h-64 w-64 rounded-full bg-blue-500/30 blur-3xl" />
       <div className="max-w-7xl mx-auto relative">
-        <div className="grid md:grid-cols-2 lg:grid-cols-6 gap-8 md:gap-12 mb-12">
-          <div className="lg:col-span-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8 sm:gap-10 mb-10 sm:mb-12">
+          <div className="lg:col-span-2 sm:col-span-2">
             <Link href="/" className="flex items-center gap-3 mb-4">
               <div>
                 <Image
@@ -68,40 +68,40 @@ const Footer = () => {
                   alt="Apna Kharcha"
                   width={180}
                   height={80}
-                  className="h-15 w-auto"
+                  className="h-12 sm:h-14 w-auto"
                 />
               </div>
             </Link>
-            <p className="text-white/70 leading-relaxed mb-6 max-w-md">
+            <p className="text-white/70 text-sm sm:text-base leading-relaxed mb-6 max-w-md">
               Student-first expense and room management. Build rooms, split
               bills, assign tasks, and stay organized together. MVP launches Aug
               15, 2026.
             </p>
-            <div className="flex gap-3">
+            <div className="flex flex-wrap gap-3">
               <a
                 href="#"
-                className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
+                className="w-9 h-9 sm:w-10 sm:h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
                 aria-label="Twitter"
               >
                 <Twitter className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
+                className="w-9 h-9 sm:w-10 sm:h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
                 aria-label="Instagram"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
+                className="w-9 h-9 sm:w-10 sm:h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
                 aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
+                className="w-9 h-9 sm:w-10 sm:h-10 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors duration-300"
                 aria-label="GitHub"
               >
                 <Github className="w-5 h-5" />
@@ -110,7 +110,7 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-4 text-lg">Product</h3>
+            <h3 className="text-white font-semibold mb-4 text-base sm:text-lg">Product</h3>
             <ul className="space-y-3">
               {links.product.map((link, idx) => (
                 <li key={idx}>
@@ -136,7 +136,7 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-4 text-lg">Company</h3>
+            <h3 className="text-white font-semibold mb-4 text-base sm:text-lg">Company</h3>
             <ul className="space-y-3">
               {links.company.map((link, idx) => (
                 <li key={idx}>
@@ -155,7 +155,7 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-4 text-lg">Resources</h3>
+            <h3 className="text-white font-semibold mb-4 text-base sm:text-lg">Resources</h3>
             <ul className="space-y-3">
               <li>
                 <Link
@@ -199,7 +199,7 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-4 text-lg">Legal</h3>
+            <h3 className="text-white font-semibold mb-4 text-base sm:text-lg">Legal</h3>
             <ul className="space-y-3">
               {links.legal.map((link, idx) => (
                 <li key={idx}>
@@ -218,12 +218,12 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-8">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="border-t border-white/10 pt-6 sm:pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
             <p className="text-white/60 text-sm">
               © {new Date().getFullYear()} Apna Kharcha. All rights reserved.
             </p>
-            <div className="flex flex-col items-center md:items-end gap-3 text-sm">
+            <div className="flex flex-col items-start md:items-end gap-3 text-sm">
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-white/60" />
                 <a
