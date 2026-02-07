@@ -15,18 +15,18 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mt-4 rounded-2xl border border-black/10 bg-white/70 backdrop-blur-xl shadow-[0_8px_40px_rgba(15,23,42,0.08)]">
-          <div className="flex items-center justify-between h-16 md:h-20 px-4 md:px-6">
-            <Link href="/" className="flex items-center gap-3">
+    <nav className="fixed top-0 left-0 right-0 z-50 w-full overflow-x-hidden">
+      <div className="w-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
+        <div className="mt-3 sm:mt-4 w-full rounded-2xl border border-black/10 bg-white/70 backdrop-blur-xl shadow-[0_8px_40px_rgba(15,23,42,0.08)]">
+          <div className="flex items-center justify-between h-14 sm:h-16 md:h-20 px-3 sm:px-4 md:px-6 min-w-0">
+            <Link href="/" className="flex items-center gap-3 min-w-0">
               <div className="leading-tight">
                 <Image
                   src="/logo.png"
                   alt="Apna Kharcha"
                   width={180}
                   height={80}
-                  className="h-15 w-auto"
+                  className="h-9 sm:h-11 md:h-14 w-auto max-w-[140px] sm:max-w-[170px] md:max-w-[200px] object-contain"
                   priority
                 />
               </div>
@@ -67,7 +67,7 @@ const Navbar = () => {
       </div>
 
       {isOpen && (
-        <div className="lg:hidden mt-2 mx-4 rounded-2xl border border-black/10 bg-white shadow-lg">
+        <div className="lg:hidden mt-2 mx-3 sm:mx-4 rounded-2xl border border-black/10 bg-white shadow-lg">
           <div className="px-4 pt-3 pb-4 space-y-1">
             {navLinks.map((link) => (
               <Link

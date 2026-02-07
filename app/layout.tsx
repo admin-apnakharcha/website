@@ -77,9 +77,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased bg-[#f7f5f2] text-ink">
-        <div className="pointer-events-none absolute -top-40 -left-40 h-[520px] w-[520px] rounded-full bg-gradient-to-br from-blue-200/60 via-white to-emerald-100 blur-3xl" />
-        <div className="pointer-events-none absolute top-32 right-[-120px] h-[420px] w-[420px] rounded-full bg-gradient-to-br from-amber-200/70 via-white to-blue-100 blur-3xl" />
+      <body className="antialiased bg-[#f7f5f2] text-ink relative overflow-x-hidden">
+        <div className="pointer-events-none absolute -top-40 -left-40 hidden sm:block h-[520px] w-[520px] rounded-full bg-gradient-to-br from-blue-200/60 via-white to-emerald-100 blur-3xl" />
+        <div className="pointer-events-none absolute top-32 right-[-120px] hidden sm:block h-[420px] w-[420px] rounded-full bg-gradient-to-br from-amber-200/70 via-white to-blue-100 blur-3xl" />
         <Navbar />
         <main className="relative">{children}</main>
       </body>
